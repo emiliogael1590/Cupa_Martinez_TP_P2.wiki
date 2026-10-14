@@ -1,9 +1,9 @@
-#Sistema de implementación de entrenamiento - Gimnasio
+# Sistema de implementación de entrenamiento - Gimnasio
 Este proyecto implementa un sistema modular para gestionar usuarios, entrenadores y rutinas en un gimnasio.
 Esta desarrollado en C# usando principio SOLID
 
 **Contenido de esta documentación**
-1.[Análisis del problema]()
-2.[Requerimientos]()
-3.[Modelado UML]()
-4.[diseño de subsistemas]()
+1. [Análisis del problema](https://github.com/emiliogael1590/Cupa_Martinez_TP_P2/wiki/1.-An%C3%A1lisis-Del-Problema)
+2. [Requerimientos]()
+3. [Modelado UML]()
+4. [diseño de subsistemas]()
